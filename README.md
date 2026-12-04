@@ -12,5 +12,10 @@ Repository ini berisi kumpulan kode latihan dan tugas kuliah semester 1 mengenai
   * **Matrix**: Pembentukan matriks (`matrix()`, `cbind()`), manipulasi elemen, transpose, invers (`solve()`), dan perkalian matriks.
   * **Data Frame**: Pembuatan tabel data dan perbedaan akses kolom sebagai vektor vs data frame.
   * **List**: Penggabungan berbagai objek berbeda (vektor, matriks, dan label karakter) dalam satu struktur.
- 
+
+ ## 🚀 Cara Menjalankan Kode
+
+1. Pastikan **R** dan **RStudio** sudah terinstal di komputer.
+2. Unduh (*download*) atau *clone* repository ini.
+3. Buka file `.R` di RStudio, blok seluruh kode (`Ctrl + A`), lalu tekan `Ctrl + Enter` untuk melihat hasil di Console.
   
