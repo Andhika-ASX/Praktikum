@@ -13,6 +13,12 @@ Repository ini berisi kumpulan kode latihan dan tugas kuliah semester 1 mengenai
   * **Data Frame**: Pembuatan tabel data dan perbedaan akses kolom sebagai vektor vs data frame.
   * **List**: Penggabungan berbagai objek berbeda (vektor, matriks, dan label karakter) dalam satu struktur.
 
+* **`03-fungsi-sekuensial-percabangan.R`**: Pembuatan fungsi kustom (`function()`) dan kontrol alur program di R:
+  * **Struktur Sekuensial**: Fungsi perhitungan keliling persegi panjang.
+  * **Percabangan `if-else`**: Sistem konversi nilai angka (0–100) ke predikat huruf (`A`–`E`) lengkap dengan validasi rentang nilai.
+  * **Input Interaktif (`readline`)**: Kalkulator pilihan untuk menghitung luas permukaan dan volume tabung.
+  * **Percabangan `switch`**: Pemilihan kelompok vektor bilangan (`ganjil`, `genap`, `bulat`, dan `prima`).
+
  ## 🚀 Cara Menjalankan Kode
 
 1. Pastikan **R** dan **RStudio** sudah terinstal di komputer.
